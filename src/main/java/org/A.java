@@ -1,4 +1,4 @@
-package example;
+package org;
 
 public class A {
     int a;
